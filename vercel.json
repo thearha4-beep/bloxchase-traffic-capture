@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/traffic_capture.php",
+      "destination": "/api/traffic_capture.php.js"
+    }
+  ]
+}
